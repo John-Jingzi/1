@@ -1,0 +1,4 @@
+# Only needed when you want to swap synthetic data for real A-share data.
+# The default analysis runs on pure stdlib without these.
+akshare>=1.13.0
+pandas>=2.0
